@@ -2,6 +2,11 @@
 
 An AI-powered chatbot built using Retrieval-Augmented Generation (RAG), Google Gemini, Pinecone Vector Database, and Streamlit. The application allows users to upload PDF documents and ask questions based on document content using semantic search and conversational memory.
 
+## 🚀 Live Demo
+
+* Application: https://ai-chatbot-using-llm-rag.streamlit.app/
+
+
 ## Features
 
 * Upload PDF documents through the Streamlit interface
